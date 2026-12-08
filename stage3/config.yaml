@@ -1,0 +1,37 @@
+# Inherits the model layout, dataset and normalization from --resume.
+robots:
+  - {id: g1, spec: configs/robots/g1.yaml, num_envs: 8192}
+  - {id: roban, spec: configs/robots/roban.yaml, num_envs: 16384}
+  - {id: t800, spec: configs/robots/t800.yaml, num_envs: 8192}
+
+dataset:
+  lazy_fk: true
+
+sim:
+  epa_horizon: 30
+
+getup:
+  # From 76k, collect lying starts for 12k rounds before adding pushes.
+  push_iteration: 88000
+  immune_probability: 0.30
+  lie_probability: 0.30
+  lie_pose_probs: [0.40, 0.30, 0.30]
+  lie_height_m: [0.35, 0.55]
+  push:
+    interval_s: [2.0, 4.0]
+    speed_m_s: [3.0, 7.0]
+    angular_speed_rad_s: 3.0
+    down_probability: 0.30
+    down_speed_m_s: [1.5, 3.0]
+
+world_model:
+  lr: 0.00002
+
+training:
+  iterations: 138000
+  initial_collect_steps: 40
+  update_to_data_ratio: 0.4
+  imagination_steps: 32
+  imagination_batch: 4096
+  action_noise: 0.1
+  collect_det_frac: 0.5

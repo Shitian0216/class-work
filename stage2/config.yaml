@@ -1,0 +1,101 @@
+# Three-robot shared tracking. Environment counts are totals across the worker GPUs.
+extends: ../stage1/config.yaml
+robots:
+  - {id: g1, spec: configs/robots/g1.yaml, num_envs: 8192}
+  - {id: roban, spec: configs/robots/roban.yaml, num_envs: 8192}
+  - {id: t800, spec: configs/robots/t800.yaml, num_envs: 8192}
+dataset:
+  packed_index: data/seed/all_50hz/index.json
+  shard_iterations: 250
+  shared_lie_resets: false
+  shards_per_batch: 128
+  host_packed: true
+  reset_sampling: hybrid_return
+  fail_reset: 0.0
+sim:
+  lie_down_reset_prob: 0.0
+  action_clip: 20.0
+  normalize_action_effort: true
+  nconmax: 128
+  njmax: 640
+  check_warp_capacity: true
+  cover_clip_starts: false
+  include_ground_references: true
+  clip_start_reset_prob: 0.0
+  per_world_randomization: true
+replay:
+  steps_per_env: 1000
+world_model:
+  hidden: [2048, 2048, 2048]
+  structured: true
+  window: 8
+  updates_per_iteration: 10
+  batch_windows: 2048
+  optimizer: muon
+  lr: 0.0002
+  grad_clip_norm: 1.0
+  root_weight: 1.0
+  joint_weight: 1.0
+  amp: bf16
+  compile: true
+  no_sync: true
+training:
+  seed: 0
+  iterations: 128000
+  initial_collect_steps: 10
+  world_model_warmup_iterations: 0
+  update_to_data_ratio: 0.4
+  imagination_steps: 32
+  imagination_batch: 4096
+  history_frames: 10
+  goal_frames: 10
+  z_dim: 32
+  morphology_dim: 64
+  policy_hidden: [2048, 1024, 512, 256]
+  value_hidden: [256, 128]
+  policy_optimizer: muon
+  action_noise: 0.1
+  observation_noise: true
+  value_epochs: 5
+  value_minibatches: 4
+  lr_decay_iterations: 100000
+  gamma: 0.99
+  lambda_return: 0.95
+  policy_ema: 0.0
+  checkpoint_every: 1000
+  log_every: 25
+  robot_specific_normalization: true
+  root_tracking: false
+  bound_value: false
+  clip_end_terminal: false
+  archive_checkpoints: true
+  observation_noise_profile: proprioceptive
+  collect_det_frac: 0.5
+  clean_action_record: false
+  resume_world_model_warmup_iterations: 0
+  v_clip: 0.0
+  v_clip_raw: false
+  wm_guard: 0.0
+  v_guard: 0.0
+  recipe: full_motion
+  ref_encoder: mlp
+  observation_normalization: noisy
+  precision: mixed_bf16
+  sensor_only: true
+discriminator:
+  hidden: [1024, 1024, 1024]
+  optimizer: adam
+  lr: 1.0e-05
+  weight_decay: 0.0
+  grad_penalty: 10.0
+  style_weight: 0.05
+  pair_weight: 0.1
+  pair_margin: 0.2
+  batch_pairs: 1024
+  style_logit_clip: 2.0
+  enabled: false
+evaluation:
+  max_frames_per_clip: 500
+  open_loop_starts_per_clip: 4
+  recovery_hold_steps: 15
+  split: all

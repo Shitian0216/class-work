@@ -1,0 +1,127 @@
+# Roban joint gains, target scales and effort limits in actuator order.
+control_joints:
+  names:
+  - leg_l1_joint
+  - leg_l2_joint
+  - leg_l3_joint
+  - leg_l4_joint
+  - leg_l5_joint
+  - leg_l6_joint
+  - leg_r1_joint
+  - leg_r2_joint
+  - leg_r3_joint
+  - leg_r4_joint
+  - leg_r5_joint
+  - leg_r6_joint
+  - waist_yaw_joint
+  - zarm_l1_joint
+  - zarm_l2_joint
+  - zarm_l3_joint
+  - zarm_l4_joint
+  - zarm_r1_joint
+  - zarm_r2_joint
+  - zarm_r3_joint
+  - zarm_r4_joint
+training:
+  init_state:
+    default_joint_angles:
+      leg_l1_joint: 0.0
+      leg_l2_joint: 0.0
+      leg_l3_joint: 0.0
+      leg_l4_joint: 0.0
+      leg_l5_joint: 0.0
+      leg_l6_joint: 0.0
+      leg_r1_joint: 0.0
+      leg_r2_joint: 0.0
+      leg_r3_joint: 0.0
+      leg_r4_joint: 0.0
+      leg_r5_joint: 0.0
+      leg_r6_joint: 0.0
+      waist_yaw_joint: 0.0
+      zarm_l1_joint: 0.0
+      zarm_l2_joint: 0.0
+      zarm_l3_joint: 0.0
+      zarm_l4_joint: 0.0
+      zarm_r1_joint: 0.0
+      zarm_r2_joint: 0.0
+      zarm_r3_joint: 0.0
+      zarm_r4_joint: 0.0
+  control:
+    action_scale: 0.25
+    effort_limit_scale: 1.0
+    effort_limit:
+    - 150.0
+    - 150.0
+    - 70.0
+    - 150.0
+    - 74.0
+    - 74.0
+    - 150.0
+    - 150.0
+    - 70.0
+    - 150.0
+    - 74.0
+    - 74.0
+    - 80.0
+    - 14.1
+    - 37.0
+    - 37.0
+    - 37.0
+    - 14.1
+    - 37.0
+    - 37.0
+    - 37.0
+    stiffness:
+      leg_l1_joint: 80.0
+      leg_l2_joint: 80.0
+      leg_l3_joint: 80.0
+      leg_l4_joint: 80.0
+      leg_l5_joint: 30.0
+      leg_l6_joint: 30.0
+      leg_r1_joint: 80.0
+      leg_r2_joint: 80.0
+      leg_r3_joint: 80.0
+      leg_r4_joint: 80.0
+      leg_r5_joint: 30.0
+      leg_r6_joint: 30.0
+      waist_yaw_joint: 120.0
+      zarm_l1_joint: 20.0
+      zarm_l2_joint: 20.0
+      zarm_l3_joint: 20.0
+      zarm_l4_joint: 20.0
+      zarm_r1_joint: 20.0
+      zarm_r2_joint: 20.0
+      zarm_r3_joint: 20.0
+      zarm_r4_joint: 20.0
+    damping:
+      leg_l1_joint: 3.0
+      leg_l2_joint: 3.0
+      leg_l3_joint: 3.0
+      leg_l4_joint: 3.0
+      leg_l5_joint: 1.5
+      leg_l6_joint: 1.5
+      leg_r1_joint: 3.0
+      leg_r2_joint: 3.0
+      leg_r3_joint: 3.0
+      leg_r4_joint: 3.0
+      leg_r5_joint: 1.5
+      leg_r6_joint: 1.5
+      waist_yaw_joint: 4.0
+      zarm_l1_joint: 1.0
+      zarm_l2_joint: 1.0
+      zarm_l3_joint: 1.0
+      zarm_l4_joint: 1.0
+      zarm_r1_joint: 1.0
+      zarm_r2_joint: 1.0
+      zarm_r3_joint: 1.0
+      zarm_r4_joint: 1.0
+    action_target_scales:
+      waist_yaw_joint: 0.3606
+      zarm_l1_joint: 0.5712
+      zarm_l2_joint: 0.6964
+      zarm_l3_joint: 0.3299
+      zarm_l4_joint: 0.4765
+      zarm_r1_joint: 0.6394
+      zarm_r2_joint: 0.6887
+      zarm_r3_joint: 0.3299
+      zarm_r4_joint: 0.4765

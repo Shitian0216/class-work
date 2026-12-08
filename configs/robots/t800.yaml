@@ -1,0 +1,45 @@
+id: t800
+mjcf: ../assets/t800/xml/serial_t800_tpose_mjcf.xml
+root_body: LINK_BASE
+control: mjcf_armature
+# Simulation PD gains derived from joint armature.
+natural_frequency_hz: 5.0
+damping_ratio: 2.0
+tracked: [LINK_BASE, LINK_HIP_ROLL_L, LINK_KNEE_PITCH_L, LINK_FOOT_L,
+          LINK_HIP_ROLL_R, LINK_KNEE_PITCH_R, LINK_FOOT_R, LINK_WAIST_YAW,
+          LINK_SHOULDER_ROLL_L, LINK_ELBOW_PITCH_L, LINK_WRIST_END_L,
+          LINK_SHOULDER_ROLL_R, LINK_ELBOW_PITCH_R, LINK_WRIST_END_R,
+          LINK_HEAD_PITCH, LINK_HEAD_YAW]
+torso: LINK_WAIST_YAW
+hands: [LINK_WRIST_END_L, LINK_WRIST_END_R]
+feet: [LINK_FOOT_L, LINK_FOOT_R]
+semantic:
+  J00_HIP_PITCH_L: left_hip_pitch
+  J01_HIP_ROLL_L: left_hip_roll
+  J02_HIP_YAW_L: left_hip_yaw
+  J03_KNEE_PITCH_L: left_knee
+  J04_ANKLE_PITCH_L: left_ankle_pitch
+  J05_ANKLE_ROLL_L: left_ankle_roll
+  J06_HIP_PITCH_R: right_hip_pitch
+  J07_HIP_ROLL_R: right_hip_roll
+  J08_HIP_YAW_R: right_hip_yaw
+  J09_KNEE_PITCH_R: right_knee
+  J10_ANKLE_PITCH_R: right_ankle_pitch
+  J11_ANKLE_ROLL_R: right_ankle_roll
+  J12_TORSO_YAW: waist_yaw
+  J13_SHOULDER_PITCH_L: left_shoulder_pitch
+  J14_SHOULDER_ROLL_L: left_shoulder_roll
+  J15_SHOULDER_YAW_L: left_shoulder_yaw
+  J16_ELBOW_PITCH_L: left_elbow
+  J17_ELBOW_YAW_L: left_elbow_yaw
+  J18_SHOULDER_PITCH_R: right_shoulder_pitch
+  J19_SHOULDER_ROLL_R: right_shoulder_roll
+  J20_SHOULDER_YAW_R: right_shoulder_yaw
+  J21_ELBOW_PITCH_R: right_elbow
+  J22_ELBOW_YAW_R: right_elbow_yaw
+  J23_HEAD_PITCH: head_pitch
+  J24_HEAD_YAW: head_yaw
+reference:
+  format: qpos_npz
+  source_dir: ../T800
+  root_quat_order: wxyz

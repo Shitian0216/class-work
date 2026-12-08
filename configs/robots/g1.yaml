@@ -1,0 +1,15 @@
+id: g1
+mjcf: multi_robot_mimic/assets/g1/scene.xml
+root_body: pelvis
+control: g1_calibrated
+tracked: [pelvis, left_hip_roll_link, left_knee_link, left_ankle_roll_link,
+          right_hip_roll_link, right_knee_link, right_ankle_roll_link, torso_link,
+          left_shoulder_roll_link, left_elbow_link, left_wrist_yaw_link,
+          right_shoulder_roll_link, right_elbow_link, right_wrist_yaw_link]
+torso: torso_link
+hands: [left_wrist_yaw_link, right_wrist_yaw_link]
+feet: [left_ankle_roll_link, right_ankle_roll_link]
+reference:
+  root_quat_order: xyzw
+  format: seed_csv
+  source_dir: ../g1_50hz/csv

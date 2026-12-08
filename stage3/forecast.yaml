@@ -1,0 +1,10 @@
+extends: config.yaml
+
+training:
+  iterations: 200000
+
+world_model:
+  recovery_forecast:
+    horizons: [4, 8]  # 80 and 160 ms at 50 Hz
+    push_lookback: 10
+    loss_weight: 0.25

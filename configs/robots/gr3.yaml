@@ -1,0 +1,264 @@
+# PD and armature source: Fourier PPV211_HUMANOID_CFG, revision 74249f7300d34e8affce90a294e879aa16fb12d8.
+# Torque limits also respect the retarget MJCF's joint force ranges.
+id: gr3
+mjcf: ../assets/fourier_gr3/mjcf/gr3v2_1_1_mimic.xml
+root_body: gr3_float_root
+control: joint_pd
+control_file: configs/robots/gr3.yaml
+tracked:
+- gr3_float_root
+- left_thigh_roll_link
+- left_shank_pitch_link
+- left_foot_roll_link
+- right_thigh_roll_link
+- right_shank_pitch_link
+- right_foot_roll_link
+- torso_link
+- left_upper_arm_roll_link
+- left_lower_arm_pitch_link
+- left_end_effector_link
+- right_upper_arm_roll_link
+- right_lower_arm_pitch_link
+- right_end_effector_link
+torso: torso_link
+hands:
+- left_end_effector_link
+- right_end_effector_link
+feet:
+- left_foot_roll_link
+- right_foot_roll_link
+semantic:
+  waist_yaw_joint: waist_yaw
+  waist_roll_joint: waist_roll
+  waist_pitch_joint: waist_pitch
+  head_yaw_joint: head_yaw
+  head_pitch_joint: head_pitch
+  right_shoulder_pitch_joint: right_shoulder_pitch
+  right_shoulder_roll_joint: right_shoulder_roll
+  right_shoulder_yaw_joint: right_shoulder_yaw
+  right_elbow_pitch_joint: right_elbow
+  right_wrist_yaw_joint: right_wrist_yaw
+  right_wrist_pitch_joint: right_wrist_pitch
+  right_wrist_roll_joint: right_wrist_roll
+  left_shoulder_pitch_joint: left_shoulder_pitch
+  left_shoulder_roll_joint: left_shoulder_roll
+  left_shoulder_yaw_joint: left_shoulder_yaw
+  left_elbow_pitch_joint: left_elbow
+  left_wrist_yaw_joint: left_wrist_yaw
+  left_wrist_pitch_joint: left_wrist_pitch
+  left_wrist_roll_joint: left_wrist_roll
+  right_hip_pitch_joint: right_hip_pitch
+  right_hip_roll_joint: right_hip_roll
+  right_hip_yaw_joint: right_hip_yaw
+  right_knee_pitch_joint: right_knee
+  right_ankle_pitch_joint: right_ankle_pitch
+  right_ankle_roll_joint: right_ankle_roll
+  left_hip_pitch_joint: left_hip_pitch
+  left_hip_roll_joint: left_hip_roll
+  left_hip_yaw_joint: left_hip_yaw
+  left_knee_pitch_joint: left_knee
+  left_ankle_pitch_joint: left_ankle_pitch
+  left_ankle_roll_joint: left_ankle_roll
+signs: {}
+reference:
+  format: qpos_npz
+  source_dir: ../Fourier_GR3
+  root_quat_order: wxyz
+control_joints:
+  names:
+  - waist_yaw_joint
+  - waist_roll_joint
+  - waist_pitch_joint
+  - head_yaw_joint
+  - head_pitch_joint
+  - right_shoulder_pitch_joint
+  - right_shoulder_roll_joint
+  - right_shoulder_yaw_joint
+  - right_elbow_pitch_joint
+  - right_wrist_yaw_joint
+  - right_wrist_pitch_joint
+  - right_wrist_roll_joint
+  - left_shoulder_pitch_joint
+  - left_shoulder_roll_joint
+  - left_shoulder_yaw_joint
+  - left_elbow_pitch_joint
+  - left_wrist_yaw_joint
+  - left_wrist_pitch_joint
+  - left_wrist_roll_joint
+  - right_hip_pitch_joint
+  - right_hip_roll_joint
+  - right_hip_yaw_joint
+  - right_knee_pitch_joint
+  - right_ankle_pitch_joint
+  - right_ankle_roll_joint
+  - left_hip_pitch_joint
+  - left_hip_roll_joint
+  - left_hip_yaw_joint
+  - left_knee_pitch_joint
+  - left_ankle_pitch_joint
+  - left_ankle_roll_joint
+training:
+  control:
+    effort_limit:
+    - 95.47
+    - 108.6
+    - 108.6
+    - 17.4
+    - 17.4
+    - 74.4
+    - 74.4
+    - 42.9
+    - 42.9
+    - 42.9
+    - 17.4
+    - 17.4
+    - 74.4
+    - 74.4
+    - 42.9
+    - 42.9
+    - 42.9
+    - 17.4
+    - 17.4
+    - 366.0
+    - 95.472
+    - 95.5
+    - 366.0
+    - 40
+    - 20
+    - 366.0
+    - 95.472
+    - 95.5
+    - 366.0
+    - 40
+    - 20
+    effort_limit_scale: 1.0
+    stiffness:
+      waist_yaw_joint: 200.0
+      waist_roll_joint: 300.0
+      waist_pitch_joint: 200.0
+      head_yaw_joint: 50.0
+      head_pitch_joint: 50.0
+      right_shoulder_pitch_joint: 200.0
+      right_shoulder_roll_joint: 200.0
+      right_shoulder_yaw_joint: 200.0
+      right_elbow_pitch_joint: 100.0
+      right_wrist_yaw_joint: 50.0
+      right_wrist_pitch_joint: 50.0
+      right_wrist_roll_joint: 50.0
+      left_shoulder_pitch_joint: 200.0
+      left_shoulder_roll_joint: 200.0
+      left_shoulder_yaw_joint: 200.0
+      left_elbow_pitch_joint: 100.0
+      left_wrist_yaw_joint: 50.0
+      left_wrist_pitch_joint: 50.0
+      left_wrist_roll_joint: 50.0
+      right_hip_pitch_joint: 200.0
+      right_hip_roll_joint: 200.0
+      right_hip_yaw_joint: 120.0
+      right_knee_pitch_joint: 200.0
+      right_ankle_pitch_joint: 115.4
+      right_ankle_roll_joint: 15
+      left_hip_pitch_joint: 200.0
+      left_hip_roll_joint: 200.0
+      left_hip_yaw_joint: 120.0
+      left_knee_pitch_joint: 200.0
+      left_ankle_pitch_joint: 115.4
+      left_ankle_roll_joint: 15
+    damping:
+      waist_yaw_joint: 20.0
+      waist_roll_joint: 30.0
+      waist_pitch_joint: 20.0
+      head_yaw_joint: 5.0
+      head_pitch_joint: 5.0
+      right_shoulder_pitch_joint: 20.0
+      right_shoulder_roll_joint: 20.0
+      right_shoulder_yaw_joint: 20.0
+      right_elbow_pitch_joint: 10.0
+      right_wrist_yaw_joint: 5.0
+      right_wrist_pitch_joint: 5.0
+      right_wrist_roll_joint: 5.0
+      left_shoulder_pitch_joint: 20.0
+      left_shoulder_roll_joint: 20.0
+      left_shoulder_yaw_joint: 20.0
+      left_elbow_pitch_joint: 10.0
+      left_wrist_yaw_joint: 5.0
+      left_wrist_pitch_joint: 5.0
+      left_wrist_roll_joint: 5.0
+      right_hip_pitch_joint: 20.0
+      right_hip_roll_joint: 20.0
+      right_hip_yaw_joint: 12.0
+      right_knee_pitch_joint: 20.0
+      right_ankle_pitch_joint: 11.54
+      right_ankle_roll_joint: 1.5
+      left_hip_pitch_joint: 20.0
+      left_hip_roll_joint: 20.0
+      left_hip_yaw_joint: 12.0
+      left_knee_pitch_joint: 20.0
+      left_ankle_pitch_joint: 11.54
+      left_ankle_roll_joint: 1.5
+    action_scale: 0.25
+    action_target_scales:
+      waist_yaw_joint: 0.1193375
+      waist_roll_joint: 0.0905
+      waist_pitch_joint: 0.13574999999999998
+      head_yaw_joint: 0.087
+      head_pitch_joint: 0.087
+      right_shoulder_pitch_joint: 0.09300000000000001
+      right_shoulder_roll_joint: 0.09300000000000001
+      right_shoulder_yaw_joint: 0.053625
+      right_elbow_pitch_joint: 0.10725
+      right_wrist_yaw_joint: 0.2145
+      right_wrist_pitch_joint: 0.087
+      right_wrist_roll_joint: 0.087
+      left_shoulder_pitch_joint: 0.09300000000000001
+      left_shoulder_roll_joint: 0.09300000000000001
+      left_shoulder_yaw_joint: 0.053625
+      left_elbow_pitch_joint: 0.10725
+      left_wrist_yaw_joint: 0.2145
+      left_wrist_pitch_joint: 0.087
+      left_wrist_roll_joint: 0.087
+      right_hip_pitch_joint: 0.4575
+      right_hip_roll_joint: 0.11933999999999999
+      right_hip_yaw_joint: 0.19895833333333332
+      right_knee_pitch_joint: 0.4575
+      right_ankle_pitch_joint: 0.08665511265164644
+      right_ankle_roll_joint: 0.3333333333333333
+      left_hip_pitch_joint: 0.4575
+      left_hip_roll_joint: 0.11933999999999999
+      left_hip_yaw_joint: 0.19895833333333332
+      left_knee_pitch_joint: 0.4575
+      left_ankle_pitch_joint: 0.08665511265164644
+      left_ankle_roll_joint: 0.3333333333333333
+  init_state:
+    default_joint_angles:
+      waist_yaw_joint: 0.0
+      waist_roll_joint: 0.0
+      waist_pitch_joint: 0.0
+      head_yaw_joint: 0.0
+      head_pitch_joint: 0.0
+      right_shoulder_pitch_joint: 0.1
+      right_shoulder_roll_joint: -0.15
+      right_shoulder_yaw_joint: 0.25
+      right_elbow_pitch_joint: -0.5
+      right_wrist_yaw_joint: 0.0
+      right_wrist_pitch_joint: 0.0
+      right_wrist_roll_joint: 0.0
+      left_shoulder_pitch_joint: 0.1
+      left_shoulder_roll_joint: 0.15
+      left_shoulder_yaw_joint: -0.25
+      left_elbow_pitch_joint: -0.5
+      left_wrist_yaw_joint: 0.0
+      left_wrist_pitch_joint: 0.0
+      left_wrist_roll_joint: 0.0
+      right_hip_pitch_joint: -0.2618
+      right_hip_roll_joint: 0.0
+      right_hip_yaw_joint: 0.0
+      right_knee_pitch_joint: 0.5236
+      right_ankle_pitch_joint: -0.2618
+      right_ankle_roll_joint: 0.0
+      left_hip_pitch_joint: -0.2618
+      left_hip_roll_joint: 0.0
+      left_hip_yaw_joint: 0.0
+      left_knee_pitch_joint: 0.5236
+      left_ankle_pitch_joint: -0.2618
+      left_ankle_roll_joint: 0.0

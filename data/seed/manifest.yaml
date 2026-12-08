@@ -1,0 +1,1389 @@
+dataset: seed
+control_hz: 50
+clips:
+- robot_id: g1
+  source_clip_id: crawl/231010/stand_up_lying_R_002__A473
+  source_variant: original
+  file: ../g1_50hz/csv/crawl/231010/stand_up_lying_R_002__A473.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  lie_frames:
+  - 0
+  split: train
+  length_50hz: 305
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 153
+  - stage: upright
+    start: 153
+    end: 305
+- robot_id: roban
+  source_clip_id: crawl/231010/stand_up_lying_R_002__A473
+  source_variant: original
+  file: ../roban_50hz/crawl/231010/stand_up_lying_R_002__A473.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  lie_frames:
+  - 0
+  split: train
+  length_50hz: 305
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 153
+  - stage: upright
+    start: 153
+    end: 305
+- robot_id: t800
+  source_clip_id: crawl/231010/stand_up_lying_R_002__A473
+  source_variant: original
+  file: ../T800/crawl/231010/stand_up_lying_R_002__A473.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  lie_frames:
+  - 0
+  split: train
+  length_50hz: 305
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 153
+  - stage: upright
+    start: 153
+    end: 305
+- robot_id: g1
+  source_clip_id: crawl/231010/stand_up_lying_R_002__A474
+  source_variant: original
+  file: ../g1_50hz/csv/crawl/231010/stand_up_lying_R_002__A474.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  lie_frames:
+  - 0
+  split: train
+  length_50hz: 377
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 78
+  - stage: upright
+    start: 78
+    end: 377
+- robot_id: roban
+  source_clip_id: crawl/231010/stand_up_lying_R_002__A474
+  source_variant: original
+  file: ../roban_50hz/crawl/231010/stand_up_lying_R_002__A474.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  lie_frames:
+  - 0
+  split: train
+  length_50hz: 377
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 78
+  - stage: upright
+    start: 78
+    end: 377
+- robot_id: t800
+  source_clip_id: crawl/231010/stand_up_lying_R_002__A474
+  source_variant: original
+  file: ../T800/crawl/231010/stand_up_lying_R_002__A474.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  lie_frames:
+  - 0
+  split: train
+  length_50hz: 377
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 78
+  - stage: upright
+    start: 78
+    end: 377
+- robot_id: g1
+  source_clip_id: crawl/231010/stand_up_lying_stomach_R_002__A474
+  source_variant: original
+  file: ../g1_50hz/csv/crawl/231010/stand_up_lying_stomach_R_002__A474.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  lie_frames:
+  - 0
+  split: train
+  length_50hz: 437
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 219
+  - stage: upright
+    start: 219
+    end: 437
+- robot_id: roban
+  source_clip_id: crawl/231010/stand_up_lying_stomach_R_002__A474
+  source_variant: original
+  file: ../roban_50hz/crawl/231010/stand_up_lying_stomach_R_002__A474.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  lie_frames:
+  - 0
+  split: train
+  length_50hz: 437
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 219
+  - stage: upright
+    start: 219
+    end: 437
+- robot_id: t800
+  source_clip_id: crawl/231010/stand_up_lying_stomach_R_002__A474
+  source_variant: original
+  file: ../T800/crawl/231010/stand_up_lying_stomach_R_002__A474.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  lie_frames:
+  - 0
+  split: train
+  length_50hz: 437
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 219
+  - stage: upright
+    start: 219
+    end: 437
+- robot_id: g1
+  source_clip_id: crawl/231010/stand_up_lying_stomach_R_002__A475
+  source_variant: original
+  file: ../g1_50hz/csv/crawl/231010/stand_up_lying_stomach_R_002__A475.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  lie_frames:
+  - 0
+  split: train
+  length_50hz: 470
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 330
+  - stage: upright
+    start: 330
+    end: 470
+- robot_id: roban
+  source_clip_id: crawl/231010/stand_up_lying_stomach_R_002__A475
+  source_variant: original
+  file: ../roban_50hz/crawl/231010/stand_up_lying_stomach_R_002__A475.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  lie_frames:
+  - 0
+  split: train
+  length_50hz: 470
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 330
+  - stage: upright
+    start: 330
+    end: 470
+- robot_id: t800
+  source_clip_id: crawl/231010/stand_up_lying_stomach_R_002__A475
+  source_variant: original
+  file: ../T800/crawl/231010/stand_up_lying_stomach_R_002__A475.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  lie_frames:
+  - 0
+  split: train
+  length_50hz: 470
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 330
+  - stage: upright
+    start: 330
+    end: 470
+- robot_id: g1
+  source_clip_id: main/210531/looking_in_the_mirror_amateur_003__A001
+  source_variant: original
+  file: ../g1_50hz/csv/main/210531/looking_in_the_mirror_amateur_003__A001.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: train
+  length_50hz: 755
+  phases:
+  - stage: gesture
+    start: 0
+    end: 755
+- robot_id: roban
+  source_clip_id: main/210531/looking_in_the_mirror_amateur_003__A001
+  source_variant: original
+  file: ../roban_50hz/main/210531/looking_in_the_mirror_amateur_003__A001.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: train
+  length_50hz: 755
+  phases:
+  - stage: gesture
+    start: 0
+    end: 755
+- robot_id: t800
+  source_clip_id: main/210531/looking_in_the_mirror_amateur_003__A001
+  source_variant: original
+  file: ../T800/main/210531/looking_in_the_mirror_amateur_003__A001.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: train
+  length_50hz: 755
+  phases:
+  - stage: gesture
+    start: 0
+    end: 755
+- robot_id: g1
+  source_clip_id: main/210531/looking_in_the_mirror_amateur_003__A002
+  source_variant: original
+  file: ../g1_50hz/csv/main/210531/looking_in_the_mirror_amateur_003__A002.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: train
+  length_50hz: 832
+  phases:
+  - stage: gesture
+    start: 0
+    end: 832
+- robot_id: roban
+  source_clip_id: main/210531/looking_in_the_mirror_amateur_003__A002
+  source_variant: original
+  file: ../roban_50hz/main/210531/looking_in_the_mirror_amateur_003__A002.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: train
+  length_50hz: 832
+  phases:
+  - stage: gesture
+    start: 0
+    end: 832
+- robot_id: t800
+  source_clip_id: main/210531/looking_in_the_mirror_amateur_003__A002
+  source_variant: original
+  file: ../T800/main/210531/looking_in_the_mirror_amateur_003__A002.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: train
+  length_50hz: 832
+  phases:
+  - stage: gesture
+    start: 0
+    end: 832
+- robot_id: g1
+  source_clip_id: main/210531/looking_in_the_mirror_confident_001__A002
+  source_variant: original
+  file: ../g1_50hz/csv/main/210531/looking_in_the_mirror_confident_001__A002.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: train
+  length_50hz: 569
+  phases:
+  - stage: gesture
+    start: 0
+    end: 569
+- robot_id: roban
+  source_clip_id: main/210531/looking_in_the_mirror_confident_001__A002
+  source_variant: original
+  file: ../roban_50hz/main/210531/looking_in_the_mirror_confident_001__A002.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: train
+  length_50hz: 569
+  phases:
+  - stage: gesture
+    start: 0
+    end: 569
+- robot_id: t800
+  source_clip_id: main/210531/looking_in_the_mirror_confident_001__A002
+  source_variant: original
+  file: ../T800/main/210531/looking_in_the_mirror_confident_001__A002.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: train
+  length_50hz: 569
+  phases:
+  - stage: gesture
+    start: 0
+    end: 569
+- robot_id: g1
+  source_clip_id: main/210531/looking_in_the_mirror_confident_003__A002
+  source_variant: original
+  file: ../g1_50hz/csv/main/210531/looking_in_the_mirror_confident_003__A002.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: train
+  length_50hz: 636
+  phases:
+  - stage: gesture
+    start: 0
+    end: 636
+- robot_id: roban
+  source_clip_id: main/210531/looking_in_the_mirror_confident_003__A002
+  source_variant: original
+  file: ../roban_50hz/main/210531/looking_in_the_mirror_confident_003__A002.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: train
+  length_50hz: 636
+  phases:
+  - stage: gesture
+    start: 0
+    end: 636
+- robot_id: t800
+  source_clip_id: main/210531/looking_in_the_mirror_confident_003__A002
+  source_variant: original
+  file: ../T800/main/210531/looking_in_the_mirror_confident_003__A002.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: train
+  length_50hz: 636
+  phases:
+  - stage: gesture
+    start: 0
+    end: 636
+- robot_id: g1
+  source_clip_id: main/210531/looking_in_the_mirror_exaggerated_001__A002
+  source_variant: original
+  file: ../g1_50hz/csv/main/210531/looking_in_the_mirror_exaggerated_001__A002.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: train
+  length_50hz: 721
+  phases:
+  - stage: gesture
+    start: 0
+    end: 721
+- robot_id: roban
+  source_clip_id: main/210531/looking_in_the_mirror_exaggerated_001__A002
+  source_variant: original
+  file: ../roban_50hz/main/210531/looking_in_the_mirror_exaggerated_001__A002.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: train
+  length_50hz: 721
+  phases:
+  - stage: gesture
+    start: 0
+    end: 721
+- robot_id: t800
+  source_clip_id: main/210531/looking_in_the_mirror_exaggerated_001__A002
+  source_variant: original
+  file: ../T800/main/210531/looking_in_the_mirror_exaggerated_001__A002.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: train
+  length_50hz: 721
+  phases:
+  - stage: gesture
+    start: 0
+    end: 721
+- robot_id: g1
+  source_clip_id: main/210531/looking_in_the_mirror_exaggerated_002__A001
+  source_variant: original
+  file: ../g1_50hz/csv/main/210531/looking_in_the_mirror_exaggerated_002__A001.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: train
+  length_50hz: 620
+  phases:
+  - stage: gesture
+    start: 0
+    end: 620
+- robot_id: roban
+  source_clip_id: main/210531/looking_in_the_mirror_exaggerated_002__A001
+  source_variant: original
+  file: ../roban_50hz/main/210531/looking_in_the_mirror_exaggerated_002__A001.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: train
+  length_50hz: 620
+  phases:
+  - stage: gesture
+    start: 0
+    end: 620
+- robot_id: t800
+  source_clip_id: main/210531/looking_in_the_mirror_exaggerated_002__A001
+  source_variant: original
+  file: ../T800/main/210531/looking_in_the_mirror_exaggerated_002__A001.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: train
+  length_50hz: 620
+  phases:
+  - stage: gesture
+    start: 0
+    end: 620
+- robot_id: g1
+  source_clip_id: main/210531/looking_in_the_mirror_professional_001__A002
+  source_variant: original
+  file: ../g1_50hz/csv/main/210531/looking_in_the_mirror_professional_001__A002.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: train
+  length_50hz: 988
+  phases:
+  - stage: gesture
+    start: 0
+    end: 988
+- robot_id: roban
+  source_clip_id: main/210531/looking_in_the_mirror_professional_001__A002
+  source_variant: original
+  file: ../roban_50hz/main/210531/looking_in_the_mirror_professional_001__A002.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: train
+  length_50hz: 988
+  phases:
+  - stage: gesture
+    start: 0
+    end: 988
+- robot_id: t800
+  source_clip_id: main/210531/looking_in_the_mirror_professional_001__A002
+  source_variant: original
+  file: ../T800/main/210531/looking_in_the_mirror_professional_001__A002.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: train
+  length_50hz: 988
+  phases:
+  - stage: gesture
+    start: 0
+    end: 988
+- robot_id: g1
+  source_clip_id: main/210531/looking_in_the_mirror_professional_003__A001
+  source_variant: original
+  file: ../g1_50hz/csv/main/210531/looking_in_the_mirror_professional_003__A001.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: train
+  length_50hz: 688
+  phases:
+  - stage: gesture
+    start: 0
+    end: 688
+- robot_id: roban
+  source_clip_id: main/210531/looking_in_the_mirror_professional_003__A001
+  source_variant: original
+  file: ../roban_50hz/main/210531/looking_in_the_mirror_professional_003__A001.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: train
+  length_50hz: 688
+  phases:
+  - stage: gesture
+    start: 0
+    end: 688
+- robot_id: t800
+  source_clip_id: main/210531/looking_in_the_mirror_professional_003__A001
+  source_variant: original
+  file: ../T800/main/210531/looking_in_the_mirror_professional_003__A001.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: train
+  length_50hz: 688
+  phases:
+  - stage: gesture
+    start: 0
+    end: 688
+- robot_id: g1
+  source_clip_id: main/221012/walk_ff_loop_180_R_001__A053
+  source_variant: original
+  file: ../g1_50hz/csv/main/221012/walk_ff_loop_180_R_001__A053.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: train
+  length_50hz: 226
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 226
+- robot_id: roban
+  source_clip_id: main/221012/walk_ff_loop_180_R_001__A053
+  source_variant: original
+  file: ../roban_50hz/main/221012/walk_ff_loop_180_R_001__A053.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: train
+  length_50hz: 226
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 226
+- robot_id: t800
+  source_clip_id: main/221012/walk_ff_loop_180_R_001__A053
+  source_variant: original
+  file: ../T800/main/221012/walk_ff_loop_180_R_001__A053.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: train
+  length_50hz: 226
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 226
+- robot_id: g1
+  source_clip_id: main/221012/walk_ff_loop_180_R_001__A055
+  source_variant: original
+  file: ../g1_50hz/csv/main/221012/walk_ff_loop_180_R_001__A055.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: train
+  length_50hz: 226
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 226
+- robot_id: roban
+  source_clip_id: main/221012/walk_ff_loop_180_R_001__A055
+  source_variant: original
+  file: ../roban_50hz/main/221012/walk_ff_loop_180_R_001__A055.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: train
+  length_50hz: 226
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 226
+- robot_id: t800
+  source_clip_id: main/221012/walk_ff_loop_180_R_001__A055
+  source_variant: original
+  file: ../T800/main/221012/walk_ff_loop_180_R_001__A055.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: train
+  length_50hz: 226
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 226
+- robot_id: g1
+  source_clip_id: main/221012/walk_ff_loop_180_R_002__A053
+  source_variant: original
+  file: ../g1_50hz/csv/main/221012/walk_ff_loop_180_R_002__A053.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: train
+  length_50hz: 218
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 218
+- robot_id: roban
+  source_clip_id: main/221012/walk_ff_loop_180_R_002__A053
+  source_variant: original
+  file: ../roban_50hz/main/221012/walk_ff_loop_180_R_002__A053.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: train
+  length_50hz: 218
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 218
+- robot_id: t800
+  source_clip_id: main/221012/walk_ff_loop_180_R_002__A053
+  source_variant: original
+  file: ../T800/main/221012/walk_ff_loop_180_R_002__A053.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: train
+  length_50hz: 218
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 218
+- robot_id: g1
+  source_clip_id: main/221012/walk_ff_loop_180_R_002__A056
+  source_variant: original
+  file: ../g1_50hz/csv/main/221012/walk_ff_loop_180_R_002__A056.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: train
+  length_50hz: 218
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 218
+- robot_id: roban
+  source_clip_id: main/221012/walk_ff_loop_180_R_002__A056
+  source_variant: original
+  file: ../roban_50hz/main/221012/walk_ff_loop_180_R_002__A056.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: train
+  length_50hz: 218
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 218
+- robot_id: t800
+  source_clip_id: main/221012/walk_ff_loop_180_R_002__A056
+  source_variant: original
+  file: ../T800/main/221012/walk_ff_loop_180_R_002__A056.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: train
+  length_50hz: 218
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 218
+- robot_id: g1
+  source_clip_id: main/221012/walk_ff_loop_180_R_003__A053
+  source_variant: original
+  file: ../g1_50hz/csv/main/221012/walk_ff_loop_180_R_003__A053.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: train
+  length_50hz: 222
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 222
+- robot_id: roban
+  source_clip_id: main/221012/walk_ff_loop_180_R_003__A053
+  source_variant: original
+  file: ../roban_50hz/main/221012/walk_ff_loop_180_R_003__A053.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: train
+  length_50hz: 222
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 222
+- robot_id: t800
+  source_clip_id: main/221012/walk_ff_loop_180_R_003__A053
+  source_variant: original
+  file: ../T800/main/221012/walk_ff_loop_180_R_003__A053.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: train
+  length_50hz: 222
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 222
+- robot_id: g1
+  source_clip_id: main/221012/walk_ff_loop_180_R_003__A056
+  source_variant: original
+  file: ../g1_50hz/csv/main/221012/walk_ff_loop_180_R_003__A056.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: train
+  length_50hz: 222
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 222
+- robot_id: roban
+  source_clip_id: main/221012/walk_ff_loop_180_R_003__A056
+  source_variant: original
+  file: ../roban_50hz/main/221012/walk_ff_loop_180_R_003__A056.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: train
+  length_50hz: 222
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 222
+- robot_id: t800
+  source_clip_id: main/221012/walk_ff_loop_180_R_003__A056
+  source_variant: original
+  file: ../T800/main/221012/walk_ff_loop_180_R_003__A056.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: train
+  length_50hz: 222
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 222
+- robot_id: g1
+  source_clip_id: main/230906/walk_ff_loop_270_R_fast_002__A448
+  source_variant: original
+  file: ../g1_50hz/csv/main/230906/walk_ff_loop_270_R_fast_002__A448.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: train
+  length_50hz: 149
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 149
+- robot_id: roban
+  source_clip_id: main/230906/walk_ff_loop_270_R_fast_002__A448
+  source_variant: original
+  file: ../roban_50hz/main/230906/walk_ff_loop_270_R_fast_002__A448.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: train
+  length_50hz: 149
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 149
+- robot_id: t800
+  source_clip_id: main/230906/walk_ff_loop_270_R_fast_002__A448
+  source_variant: original
+  file: ../T800/main/230906/walk_ff_loop_270_R_fast_002__A448.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: train
+  length_50hz: 149
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 149
+- robot_id: g1
+  source_clip_id: main/230906/walk_ff_loop_270_R_fast_002__A449
+  source_variant: original
+  file: ../g1_50hz/csv/main/230906/walk_ff_loop_270_R_fast_002__A449.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: train
+  length_50hz: 149
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 149
+- robot_id: roban
+  source_clip_id: main/230906/walk_ff_loop_270_R_fast_002__A449
+  source_variant: original
+  file: ../roban_50hz/main/230906/walk_ff_loop_270_R_fast_002__A449.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: train
+  length_50hz: 149
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 149
+- robot_id: t800
+  source_clip_id: main/230906/walk_ff_loop_270_R_fast_002__A449
+  source_variant: original
+  file: ../T800/main/230906/walk_ff_loop_270_R_fast_002__A449.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: train
+  length_50hz: 149
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 149
+- robot_id: g1
+  source_clip_id: crawl/231010/stand_up_lying_R_002__A475
+  source_variant: original
+  file: ../g1_50hz/csv/crawl/231010/stand_up_lying_R_002__A475.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  lie_frames:
+  - 0
+  split: validation
+  length_50hz: 436
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 232
+  - stage: upright
+    start: 232
+    end: 436
+- robot_id: roban
+  source_clip_id: crawl/231010/stand_up_lying_R_002__A475
+  source_variant: original
+  file: ../roban_50hz/crawl/231010/stand_up_lying_R_002__A475.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  lie_frames:
+  - 0
+  split: validation
+  length_50hz: 436
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 232
+  - stage: upright
+    start: 232
+    end: 436
+- robot_id: t800
+  source_clip_id: crawl/231010/stand_up_lying_R_002__A475
+  source_variant: original
+  file: ../T800/crawl/231010/stand_up_lying_R_002__A475.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  lie_frames:
+  - 0
+  split: validation
+  length_50hz: 436
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 232
+  - stage: upright
+    start: 232
+    end: 436
+- robot_id: g1
+  source_clip_id: crawl/231010/stand_up_lying_stomach_R_002__A472
+  source_variant: original
+  file: ../g1_50hz/csv/crawl/231010/stand_up_lying_stomach_R_002__A472.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  lie_frames:
+  - 0
+  split: validation
+  length_50hz: 389
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 221
+  - stage: upright
+    start: 221
+    end: 389
+- robot_id: roban
+  source_clip_id: crawl/231010/stand_up_lying_stomach_R_002__A472
+  source_variant: original
+  file: ../roban_50hz/crawl/231010/stand_up_lying_stomach_R_002__A472.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  lie_frames:
+  - 0
+  split: validation
+  length_50hz: 389
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 221
+  - stage: upright
+    start: 221
+    end: 389
+- robot_id: t800
+  source_clip_id: crawl/231010/stand_up_lying_stomach_R_002__A472
+  source_variant: original
+  file: ../T800/crawl/231010/stand_up_lying_stomach_R_002__A472.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  lie_frames:
+  - 0
+  split: validation
+  length_50hz: 389
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 221
+  - stage: upright
+    start: 221
+    end: 389
+- robot_id: g1
+  source_clip_id: crawl/231010/stand_up_lying_stomach_R_002__A473
+  source_variant: original
+  file: ../g1_50hz/csv/crawl/231010/stand_up_lying_stomach_R_002__A473.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  lie_frames:
+  - 0
+  split: validation
+  length_50hz: 460
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 294
+  - stage: upright
+    start: 294
+    end: 460
+- robot_id: roban
+  source_clip_id: crawl/231010/stand_up_lying_stomach_R_002__A473
+  source_variant: original
+  file: ../roban_50hz/crawl/231010/stand_up_lying_stomach_R_002__A473.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  lie_frames:
+  - 0
+  split: validation
+  length_50hz: 460
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 294
+  - stage: upright
+    start: 294
+    end: 460
+- robot_id: t800
+  source_clip_id: crawl/231010/stand_up_lying_stomach_R_002__A473
+  source_variant: original
+  file: ../T800/crawl/231010/stand_up_lying_stomach_R_002__A473.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  lie_frames:
+  - 0
+  split: validation
+  length_50hz: 460
+  phases:
+  - stage: ground
+    start: 0
+    end: 10
+  - stage: rise
+    start: 10
+    end: 294
+  - stage: upright
+    start: 294
+    end: 460
+- robot_id: g1
+  source_clip_id: main/210531/looking_in_the_mirror_amateur_001__A001
+  source_variant: original
+  file: ../g1_50hz/csv/main/210531/looking_in_the_mirror_amateur_001__A001.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: validation
+  length_50hz: 787
+  phases:
+  - stage: gesture
+    start: 0
+    end: 787
+- robot_id: roban
+  source_clip_id: main/210531/looking_in_the_mirror_amateur_001__A001
+  source_variant: original
+  file: ../roban_50hz/main/210531/looking_in_the_mirror_amateur_001__A001.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: validation
+  length_50hz: 787
+  phases:
+  - stage: gesture
+    start: 0
+    end: 787
+- robot_id: t800
+  source_clip_id: main/210531/looking_in_the_mirror_amateur_001__A001
+  source_variant: original
+  file: ../T800/main/210531/looking_in_the_mirror_amateur_001__A001.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: validation
+  length_50hz: 787
+  phases:
+  - stage: gesture
+    start: 0
+    end: 787
+- robot_id: g1
+  source_clip_id: main/210531/looking_in_the_mirror_amateur_001__A002
+  source_variant: original
+  file: ../g1_50hz/csv/main/210531/looking_in_the_mirror_amateur_001__A002.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: validation
+  length_50hz: 831
+  phases:
+  - stage: gesture
+    start: 0
+    end: 831
+- robot_id: roban
+  source_clip_id: main/210531/looking_in_the_mirror_amateur_001__A002
+  source_variant: original
+  file: ../roban_50hz/main/210531/looking_in_the_mirror_amateur_001__A002.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: validation
+  length_50hz: 831
+  phases:
+  - stage: gesture
+    start: 0
+    end: 831
+- robot_id: t800
+  source_clip_id: main/210531/looking_in_the_mirror_amateur_001__A002
+  source_variant: original
+  file: ../T800/main/210531/looking_in_the_mirror_amateur_001__A002.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: validation
+  length_50hz: 831
+  phases:
+  - stage: gesture
+    start: 0
+    end: 831
+- robot_id: g1
+  source_clip_id: main/210531/looking_in_the_mirror_professional_003__A002
+  source_variant: original
+  file: ../g1_50hz/csv/main/210531/looking_in_the_mirror_professional_003__A002.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: validation
+  length_50hz: 788
+  phases:
+  - stage: gesture
+    start: 0
+    end: 788
+- robot_id: roban
+  source_clip_id: main/210531/looking_in_the_mirror_professional_003__A002
+  source_variant: original
+  file: ../roban_50hz/main/210531/looking_in_the_mirror_professional_003__A002.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: validation
+  length_50hz: 788
+  phases:
+  - stage: gesture
+    start: 0
+    end: 788
+- robot_id: t800
+  source_clip_id: main/210531/looking_in_the_mirror_professional_003__A002
+  source_variant: original
+  file: ../T800/main/210531/looking_in_the_mirror_professional_003__A002.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: validation
+  length_50hz: 788
+  phases:
+  - stage: gesture
+    start: 0
+    end: 788
+- robot_id: g1
+  source_clip_id: main/221012/walk_ff_loop_180_R_001__A056
+  source_variant: original
+  file: ../g1_50hz/csv/main/221012/walk_ff_loop_180_R_001__A056.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: validation
+  length_50hz: 226
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 226
+- robot_id: roban
+  source_clip_id: main/221012/walk_ff_loop_180_R_001__A056
+  source_variant: original
+  file: ../roban_50hz/main/221012/walk_ff_loop_180_R_001__A056.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: validation
+  length_50hz: 226
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 226
+- robot_id: t800
+  source_clip_id: main/221012/walk_ff_loop_180_R_001__A056
+  source_variant: original
+  file: ../T800/main/221012/walk_ff_loop_180_R_001__A056.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: validation
+  length_50hz: 226
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 226
+- robot_id: g1
+  source_clip_id: main/230906/walk_ff_loop_270_R_fast_002__A450
+  source_variant: original
+  file: ../g1_50hz/csv/main/230906/walk_ff_loop_270_R_fast_002__A450.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: validation
+  length_50hz: 149
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 149
+- robot_id: roban
+  source_clip_id: main/230906/walk_ff_loop_270_R_fast_002__A450
+  source_variant: original
+  file: ../roban_50hz/main/230906/walk_ff_loop_270_R_fast_002__A450.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: validation
+  length_50hz: 149
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 149
+- robot_id: t800
+  source_clip_id: main/230906/walk_ff_loop_270_R_fast_002__A450
+  source_variant: original
+  file: ../T800/main/230906/walk_ff_loop_270_R_fast_002__A450.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: validation
+  length_50hz: 149
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 149
+- robot_id: g1
+  source_clip_id: main/230906/walk_ff_loop_360_R_fast_001__A449
+  source_variant: original
+  file: ../g1_50hz/csv/main/230906/walk_ff_loop_360_R_fast_001__A449.csv
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: euler_xyz_deg
+  format: seed_csv
+  split: validation
+  length_50hz: 214
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 214
+- robot_id: roban
+  source_clip_id: main/230906/walk_ff_loop_360_R_fast_001__A449
+  source_variant: original
+  file: ../roban_50hz/main/230906/walk_ff_loop_360_R_fast_001__A449.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: isaac_npz
+  split: validation
+  length_50hz: 214
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 214
+- robot_id: t800
+  source_clip_id: main/230906/walk_ff_loop_360_R_fast_001__A449
+  source_variant: original
+  file: ../T800/main/230906/walk_ff_loop_360_R_fast_001__A449.npz
+  source_fps: 50
+  source_t0: 0.0
+  source_quat_order: wxyz
+  format: qpos_npz
+  split: validation
+  length_50hz: 214
+  phases:
+  - stage: locomotion
+    start: 0
+    end: 214

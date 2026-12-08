@@ -1,0 +1,7 @@
+extends: config.yaml
+robots:
+  - {id: g1, spec: configs/robots/g1.yaml, num_envs: 128}
+  - {id: roban, spec: configs/robots/roban.yaml, num_envs: 128}
+  - {id: t800, spec: configs/robots/t800.yaml, num_envs: 128}
+  - {id: h2, spec: configs/robots/h2.yaml, num_envs: 128}
+  - {id: gr3, spec: configs/robots/gr3.yaml, num_envs: 128}
