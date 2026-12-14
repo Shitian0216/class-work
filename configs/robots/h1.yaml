@@ -1,0 +1,180 @@
+# Unitree H1 (19 DoF) robot spec for cross-embodiment Scheme-A zero-shot / fast-adapt evaluation.
+# Effort limits match ../assets/h1/mjcf/h1.xml motor ctrlranges; PD gains follow Unitree H1 / mjlab conventions.
+id: h1
+mjcf: ../assets/h1/mjcf/h1.xml
+root_body: pelvis
+control: joint_pd
+control_file: configs/robots/h1.yaml
+tracked:
+- pelvis
+- left_hip_roll_link
+- left_knee_link
+- left_ankle_link
+- right_hip_roll_link
+- right_knee_link
+- right_ankle_link
+- torso_link
+- left_shoulder_roll_link
+- left_shoulder_yaw_link
+- left_elbow_link
+- right_shoulder_roll_link
+- right_shoulder_yaw_link
+- right_elbow_link
+torso: torso_link
+hands:
+- left_elbow_link
+- right_elbow_link
+feet:
+- left_ankle_link
+- right_ankle_link
+semantic:
+  left_hip_yaw_joint: left_hip_yaw
+  left_hip_roll_joint: left_hip_roll
+  left_hip_pitch_joint: left_hip_pitch
+  left_knee_joint: left_knee
+  left_ankle_joint: left_ankle_pitch
+  right_hip_yaw_joint: right_hip_yaw
+  right_hip_roll_joint: right_hip_roll
+  right_hip_pitch_joint: right_hip_pitch
+  right_knee_joint: right_knee
+  right_ankle_joint: right_ankle_pitch
+  torso_joint: waist_yaw
+  left_shoulder_pitch_joint: left_shoulder_pitch
+  left_shoulder_roll_joint: left_shoulder_roll
+  left_shoulder_yaw_joint: left_shoulder_yaw
+  left_elbow_joint: left_elbow
+  right_shoulder_pitch_joint: right_shoulder_pitch
+  right_shoulder_roll_joint: right_shoulder_roll
+  right_shoulder_yaw_joint: right_shoulder_yaw
+  right_elbow_joint: right_elbow
+signs: {}
+reference:
+  format: qpos_npz
+  source_dir: ../H1
+  root_quat_order: wxyz
+control_joints:
+  names:
+  - left_hip_yaw_joint
+  - left_hip_roll_joint
+  - left_hip_pitch_joint
+  - left_knee_joint
+  - left_ankle_joint
+  - right_hip_yaw_joint
+  - right_hip_roll_joint
+  - right_hip_pitch_joint
+  - right_knee_joint
+  - right_ankle_joint
+  - torso_joint
+  - left_shoulder_pitch_joint
+  - left_shoulder_roll_joint
+  - left_shoulder_yaw_joint
+  - left_elbow_joint
+  - right_shoulder_pitch_joint
+  - right_shoulder_roll_joint
+  - right_shoulder_yaw_joint
+  - right_elbow_joint
+training:
+  control:
+    effort_limit:
+    - 200.0
+    - 200.0
+    - 200.0
+    - 300.0
+    - 40.0
+    - 200.0
+    - 200.0
+    - 200.0
+    - 300.0
+    - 40.0
+    - 200.0
+    - 40.0
+    - 40.0
+    - 18.0
+    - 18.0
+    - 40.0
+    - 40.0
+    - 18.0
+    - 18.0
+    effort_limit_scale: 1.0
+    stiffness:
+      left_hip_yaw_joint: 150.0
+      left_hip_roll_joint: 150.0
+      left_hip_pitch_joint: 150.0
+      left_knee_joint: 200.0
+      left_ankle_joint: 40.0
+      right_hip_yaw_joint: 150.0
+      right_hip_roll_joint: 150.0
+      right_hip_pitch_joint: 150.0
+      right_knee_joint: 200.0
+      right_ankle_joint: 40.0
+      torso_joint: 200.0
+      left_shoulder_pitch_joint: 40.0
+      left_shoulder_roll_joint: 40.0
+      left_shoulder_yaw_joint: 20.0
+      left_elbow_joint: 20.0
+      right_shoulder_pitch_joint: 40.0
+      right_shoulder_roll_joint: 40.0
+      right_shoulder_yaw_joint: 20.0
+      right_elbow_joint: 20.0
+    damping:
+      left_hip_yaw_joint: 5.0
+      left_hip_roll_joint: 5.0
+      left_hip_pitch_joint: 5.0
+      left_knee_joint: 5.0
+      left_ankle_joint: 2.0
+      right_hip_yaw_joint: 5.0
+      right_hip_roll_joint: 5.0
+      right_hip_pitch_joint: 5.0
+      right_knee_joint: 5.0
+      right_ankle_joint: 2.0
+      torso_joint: 5.0
+      left_shoulder_pitch_joint: 2.0
+      left_shoulder_roll_joint: 2.0
+      left_shoulder_yaw_joint: 1.0
+      left_elbow_joint: 1.0
+      right_shoulder_pitch_joint: 2.0
+      right_shoulder_roll_joint: 2.0
+      right_shoulder_yaw_joint: 1.0
+      right_elbow_joint: 1.0
+    action_scale: 0.25
+    action_target_scales:
+      left_hip_yaw_joint: 0.3333333333333333
+      left_hip_roll_joint: 0.3333333333333333
+      left_hip_pitch_joint: 0.3333333333333333
+      left_knee_joint: 0.375
+      left_ankle_joint: 0.25
+      right_hip_yaw_joint: 0.3333333333333333
+      right_hip_roll_joint: 0.3333333333333333
+      right_hip_pitch_joint: 0.3333333333333333
+      right_knee_joint: 0.375
+      right_ankle_joint: 0.25
+      torso_joint: 0.25
+      left_shoulder_pitch_joint: 0.25
+      left_shoulder_roll_joint: 0.25
+      left_shoulder_yaw_joint: 0.225
+      left_elbow_joint: 0.225
+      right_shoulder_pitch_joint: 0.25
+      right_shoulder_roll_joint: 0.25
+      right_shoulder_yaw_joint: 0.225
+      right_elbow_joint: 0.225
+  init_state:
+    default_joint_angles:
+      left_hip_yaw_joint: 0.0
+      left_hip_roll_joint: 0.0
+      left_hip_pitch_joint: -0.4
+      left_knee_joint: 0.8
+      left_ankle_joint: -0.4
+      right_hip_yaw_joint: 0.0
+      right_hip_roll_joint: 0.0
+      right_hip_pitch_joint: -0.4
+      right_knee_joint: 0.8
+      right_ankle_joint: -0.4
+      torso_joint: 0.0
+      left_shoulder_pitch_joint: 0.0
+      left_shoulder_roll_joint: 0.0
+      left_shoulder_yaw_joint: 0.0
+      left_elbow_joint: 0.0
+      right_shoulder_pitch_joint: 0.0
+      right_shoulder_roll_joint: 0.0
+      right_shoulder_yaw_joint: 0.0
+      right_elbow_joint: 0.0

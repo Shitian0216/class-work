@@ -1,0 +1,207 @@
+# HighTorque PiPlusPro (27 DoF, 13.8 kg) robot spec for cross-embodiment zero-shot evaluation.
+id: pipluspro
+mjcf: ../assets/PiPlusPro/xml/PiPlusPro_S_12L10A2G2H1W_ZedMini.xml
+root_body: base_link
+control: joint_pd
+control_file: configs/robots/pipluspro.yaml
+tracked:
+- base_link
+- l_hip_roll_link
+- l_calf_link
+- l_ankle_roll_link
+- r_hip_roll_link
+- r_calf_link
+- r_ankle_roll_link
+- torso_link
+- l_shoulder_roll_link
+- l_elbow_link
+- l_wrist_link
+- r_shoulder_roll_link
+- r_elbow_link
+- r_wrist_link
+torso: torso_link
+hands:
+- l_wrist_link
+- r_wrist_link
+feet:
+- l_ankle_roll_link
+- r_ankle_roll_link
+semantic:
+  r_hip_pitch_joint: right_hip_pitch
+  r_hip_roll_joint: right_hip_roll
+  r_thigh_joint: right_hip_yaw
+  r_calf_joint: right_knee
+  r_ankle_pitch_joint: right_ankle_pitch
+  r_ankle_roll_joint: right_ankle_roll
+  l_hip_pitch_joint: left_hip_pitch
+  l_hip_roll_joint: left_hip_roll
+  l_thigh_joint: left_hip_yaw
+  l_calf_joint: left_knee
+  l_ankle_pitch_joint: left_ankle_pitch
+  l_ankle_roll_joint: left_ankle_roll
+  waist_yaw_joint: waist_yaw
+  r_shoulder_pitch_joint: right_shoulder_pitch
+  r_shoulder_roll_joint: right_shoulder_roll
+  r_upper_arm_joint: right_shoulder_yaw
+  r_elbow_joint: right_elbow
+  r_wrist_joint: right_wrist_yaw
+  r_gripper_joint: right_wrist_roll
+  l_shoulder_pitch_joint: left_shoulder_pitch
+  l_shoulder_roll_joint: left_shoulder_roll
+  l_upper_arm_joint: left_shoulder_yaw
+  l_elbow_joint: left_elbow
+  l_wrist_joint: left_wrist_yaw
+  l_gripper_joint: left_wrist_roll
+  head_yaw_joint: head_yaw
+  head_pitch_joint: head_pitch
+signs: {}
+reference:
+  format: qpos_npz
+  source_dir: ../PiPlusPro
+  root_quat_order: wxyz
+control_joints:
+  names:
+  - r_hip_pitch_joint
+  - r_hip_roll_joint
+  - r_thigh_joint
+  - r_calf_joint
+  - r_ankle_pitch_joint
+  - r_ankle_roll_joint
+  - l_hip_pitch_joint
+  - l_hip_roll_joint
+  - l_thigh_joint
+  - l_calf_joint
+  - l_ankle_pitch_joint
+  - l_ankle_roll_joint
+  - waist_yaw_joint
+  - r_shoulder_pitch_joint
+  - r_shoulder_roll_joint
+  - r_upper_arm_joint
+  - r_elbow_joint
+  - r_wrist_joint
+  - r_gripper_joint
+  - l_shoulder_pitch_joint
+  - l_shoulder_roll_joint
+  - l_upper_arm_joint
+  - l_elbow_joint
+  - l_wrist_joint
+  - l_gripper_joint
+  - head_yaw_joint
+  - head_pitch_joint
+training:
+  control:
+    effort_limit:
+    - 21.0
+    - 21.0
+    - 21.0
+    - 21.0
+    - 21.0
+    - 21.0
+    - 21.0
+    - 21.0
+    - 21.0
+    - 21.0
+    - 21.0
+    - 21.0
+    - 16.0
+    - 10.0
+    - 10.0
+    - 10.0
+    - 10.0
+    - 10.0
+    - 3.6
+    - 10.0
+    - 10.0
+    - 10.0
+    - 10.0
+    - 10.0
+    - 3.6
+    - 3.6
+    - 3.6
+    effort_limit_scale: 1.0
+    stiffness:
+      r_hip_pitch_joint: 60.0
+      r_hip_roll_joint: 60.0
+      r_thigh_joint: 60.0
+      r_calf_joint: 60.0
+      r_ankle_pitch_joint: 25.0
+      r_ankle_roll_joint: 25.0
+      l_hip_pitch_joint: 60.0
+      l_hip_roll_joint: 60.0
+      l_thigh_joint: 60.0
+      l_calf_joint: 60.0
+      l_ankle_pitch_joint: 25.0
+      l_ankle_roll_joint: 25.0
+      waist_yaw_joint: 40.0
+      r_shoulder_pitch_joint: 20.0
+      r_shoulder_roll_joint: 20.0
+      r_upper_arm_joint: 20.0
+      r_elbow_joint: 20.0
+      r_wrist_joint: 20.0
+      r_gripper_joint: 10.0
+      l_shoulder_pitch_joint: 20.0
+      l_shoulder_roll_joint: 20.0
+      l_upper_arm_joint: 20.0
+      l_elbow_joint: 20.0
+      l_wrist_joint: 20.0
+      l_gripper_joint: 10.0
+      head_yaw_joint: 10.0
+      head_pitch_joint: 10.0
+    damping:
+      r_hip_pitch_joint: 2.0
+      r_hip_roll_joint: 2.0
+      r_thigh_joint: 2.0
+      r_calf_joint: 2.0
+      r_ankle_pitch_joint: 1.0
+      r_ankle_roll_joint: 1.0
+      l_hip_pitch_joint: 2.0
+      l_hip_roll_joint: 2.0
+      l_thigh_joint: 2.0
+      l_calf_joint: 2.0
+      l_ankle_pitch_joint: 1.0
+      l_ankle_roll_joint: 1.0
+      waist_yaw_joint: 1.5
+      r_shoulder_pitch_joint: 1.0
+      r_shoulder_roll_joint: 1.0
+      r_upper_arm_joint: 1.0
+      r_elbow_joint: 1.0
+      r_wrist_joint: 1.0
+      r_gripper_joint: 0.5
+      l_shoulder_pitch_joint: 1.0
+      l_shoulder_roll_joint: 1.0
+      l_upper_arm_joint: 1.0
+      l_elbow_joint: 1.0
+      l_wrist_joint: 1.0
+      l_gripper_joint: 0.5
+      head_yaw_joint: 0.5
+      head_pitch_joint: 0.5
+    action_scale: 0.25
+  init_state:
+    default_joint_angles:
+      r_hip_pitch_joint: -0.2
+      r_hip_roll_joint: 0.0
+      r_thigh_joint: 0.0
+      r_calf_joint: 0.4
+      r_ankle_pitch_joint: -0.2
+      r_ankle_roll_joint: 0.0
+      l_hip_pitch_joint: -0.2
+      l_hip_roll_joint: 0.0
+      l_thigh_joint: 0.0
+      l_calf_joint: 0.4
+      l_ankle_pitch_joint: -0.2
+      l_ankle_roll_joint: 0.0
+      waist_yaw_joint: 0.0
+      r_shoulder_pitch_joint: 0.0
+      r_shoulder_roll_joint: 0.0
+      r_upper_arm_joint: 0.0
+      r_elbow_joint: 0.0
+      r_wrist_joint: 0.0
+      r_gripper_joint: 0.0
+      l_shoulder_pitch_joint: 0.0
+      l_shoulder_roll_joint: 0.0
+      l_upper_arm_joint: 0.0
+      l_elbow_joint: 0.0
+      l_wrist_joint: 0.0
+      l_gripper_joint: 0.0
+      head_yaw_joint: 0.0
+      head_pitch_joint: 0.0

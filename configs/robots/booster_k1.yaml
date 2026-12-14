@@ -1,0 +1,177 @@
+# Booster K1 (22 DoF, 18.7 kg) robot spec for cross-embodiment zero-shot evaluation.
+id: booster_k1
+mjcf: ../assets/booster_k1/K1_serial_tpose_mjcf.xml
+root_body: Trunk
+control: joint_pd
+control_file: configs/robots/booster_k1.yaml
+tracked:
+- Trunk
+- Left_Hip_Roll
+- Left_Shank
+- left_foot_link
+- Right_Hip_Roll
+- Right_Shank
+- right_foot_link
+- Trunk
+- Left_Arm_2
+- Left_Arm_3
+- left_hand_link
+- Right_Arm_2
+- Right_Arm_3
+- right_hand_link
+torso: Trunk
+hands:
+- left_hand_link
+- right_hand_link
+feet:
+- left_foot_link
+- right_foot_link
+semantic:
+  AAHead_yaw: head_yaw
+  Head_pitch: head_pitch
+  ALeft_Shoulder_Pitch: left_shoulder_pitch
+  Left_Shoulder_Roll: left_shoulder_roll
+  Left_Elbow_Pitch: left_elbow
+  Left_Elbow_Yaw: left_elbow_yaw
+  ARight_Shoulder_Pitch: right_shoulder_pitch
+  Right_Shoulder_Roll: right_shoulder_roll
+  Right_Elbow_Pitch: right_elbow
+  Right_Elbow_Yaw: right_elbow_yaw
+  Left_Hip_Pitch: left_hip_pitch
+  Left_Hip_Roll: left_hip_roll
+  Left_Hip_Yaw: left_hip_yaw
+  Left_Knee_Pitch: left_knee
+  Left_Ankle_Pitch: left_ankle_pitch
+  Left_Ankle_Roll: left_ankle_roll
+  Right_Hip_Pitch: right_hip_pitch
+  Right_Hip_Roll: right_hip_roll
+  Right_Hip_Yaw: right_hip_yaw
+  Right_Knee_Pitch: right_knee
+  Right_Ankle_Pitch: right_ankle_pitch
+  Right_Ankle_Roll: right_ankle_roll
+signs: {}
+reference:
+  format: qpos_npz
+  source_dir: ../Booster_K1
+  root_quat_order: wxyz
+control_joints:
+  names:
+  - AAHead_yaw
+  - Head_pitch
+  - ALeft_Shoulder_Pitch
+  - Left_Shoulder_Roll
+  - Left_Elbow_Pitch
+  - Left_Elbow_Yaw
+  - ARight_Shoulder_Pitch
+  - Right_Shoulder_Roll
+  - Right_Elbow_Pitch
+  - Right_Elbow_Yaw
+  - Left_Hip_Pitch
+  - Left_Hip_Roll
+  - Left_Hip_Yaw
+  - Left_Knee_Pitch
+  - Left_Ankle_Pitch
+  - Left_Ankle_Roll
+  - Right_Hip_Pitch
+  - Right_Hip_Roll
+  - Right_Hip_Yaw
+  - Right_Knee_Pitch
+  - Right_Ankle_Pitch
+  - Right_Ankle_Roll
+training:
+  control:
+    effort_limit:
+    - 7.0
+    - 7.0
+    - 10.0
+    - 10.0
+    - 10.0
+    - 10.0
+    - 10.0
+    - 10.0
+    - 10.0
+    - 10.0
+    - 45.0
+    - 30.0
+    - 30.0
+    - 45.0
+    - 20.0
+    - 20.0
+    - 45.0
+    - 30.0
+    - 30.0
+    - 45.0
+    - 20.0
+    - 20.0
+    effort_limit_scale: 1.0
+    stiffness:
+      AAHead_yaw: 10.0
+      Head_pitch: 10.0
+      ALeft_Shoulder_Pitch: 20.0
+      Left_Shoulder_Roll: 20.0
+      Left_Elbow_Pitch: 20.0
+      Left_Elbow_Yaw: 20.0
+      ARight_Shoulder_Pitch: 20.0
+      Right_Shoulder_Roll: 20.0
+      Right_Elbow_Pitch: 20.0
+      Right_Elbow_Yaw: 20.0
+      Left_Hip_Pitch: 80.0
+      Left_Hip_Roll: 80.0
+      Left_Hip_Yaw: 80.0
+      Left_Knee_Pitch: 80.0
+      Left_Ankle_Pitch: 30.0
+      Left_Ankle_Roll: 30.0
+      Right_Hip_Pitch: 80.0
+      Right_Hip_Roll: 80.0
+      Right_Hip_Yaw: 80.0
+      Right_Knee_Pitch: 80.0
+      Right_Ankle_Pitch: 30.0
+      Right_Ankle_Roll: 30.0
+    damping:
+      AAHead_yaw: 0.5
+      Head_pitch: 0.5
+      ALeft_Shoulder_Pitch: 1.0
+      Left_Shoulder_Roll: 1.0
+      Left_Elbow_Pitch: 1.0
+      Left_Elbow_Yaw: 1.0
+      ARight_Shoulder_Pitch: 1.0
+      Right_Shoulder_Roll: 1.0
+      Right_Elbow_Pitch: 1.0
+      Right_Elbow_Yaw: 1.0
+      Left_Hip_Pitch: 2.0
+      Left_Hip_Roll: 2.0
+      Left_Hip_Yaw: 2.0
+      Left_Knee_Pitch: 2.0
+      Left_Ankle_Pitch: 1.0
+      Left_Ankle_Roll: 1.0
+      Right_Hip_Pitch: 2.0
+      Right_Hip_Roll: 2.0
+      Right_Hip_Yaw: 2.0
+      Right_Knee_Pitch: 2.0
+      Right_Ankle_Pitch: 1.0
+      Right_Ankle_Roll: 1.0
+    action_scale: 0.25
+  init_state:
+    default_joint_angles:
+      AAHead_yaw: 0.0
+      Head_pitch: 0.0
+      ALeft_Shoulder_Pitch: 0.0
+      Left_Shoulder_Roll: 0.0
+      Left_Elbow_Pitch: 0.0
+      Left_Elbow_Yaw: 0.0
+      ARight_Shoulder_Pitch: 0.0
+      Right_Shoulder_Roll: 0.0
+      Right_Elbow_Pitch: 0.0
+      Right_Elbow_Yaw: 0.0
+      Left_Hip_Pitch: -0.2
+      Left_Hip_Roll: 0.0
+      Left_Hip_Yaw: 0.0
+      Left_Knee_Pitch: 0.4
+      Left_Ankle_Pitch: -0.2
+      Left_Ankle_Roll: 0.0
+      Right_Hip_Pitch: -0.2
+      Right_Hip_Roll: 0.0
+      Right_Hip_Yaw: 0.0
+      Right_Knee_Pitch: 0.4
+      Right_Ankle_Pitch: -0.2
+      Right_Ankle_Roll: 0.0

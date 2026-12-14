@@ -1,0 +1,20 @@
+# Robot specs, reference manifest, and simulation time step for data preparation.
+robots:
+  - {id: g1, spec: configs/robots/g1.yaml, num_envs: 128}
+  - {id: roban, spec: configs/robots/roban.yaml, num_envs: 128}
+  - {id: t800, spec: configs/robots/t800.yaml, num_envs: 128}
+dataset:
+  type: seed
+  manifest: data/seed/manifest.yaml
+  control_hz: 50
+  cache_dtype: float16
+sim:
+  backend: mjwarp
+  sim_dt: 0.005
+  ctrl_dt: 0.02
+  lie_down_reset_prob: 0.3
+  max_episode_steps: 500
+  friction: [0.3, 1.2]
+  zero_offset: 0.01
+  com_offset: 0.05
+  action_clip: 5.0

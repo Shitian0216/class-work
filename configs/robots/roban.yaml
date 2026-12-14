@@ -1,0 +1,45 @@
+id: roban
+mjcf: ../assets/roban/mjcf/biped_s17_verified_handball_fixedhead.xml
+root_body: base_link
+control: joint_pd
+control_file: configs/robots/roban_control.yaml
+tracked: [base_link, leg_l2_link, leg_l4_link, leg_l6_link,
+          leg_r2_link, leg_r4_link, leg_r6_link, waist_yaw_link,
+          zarm_l2_link, zarm_l4_link, l_handball,
+          zarm_r2_link, zarm_r4_link, r_handball]
+torso: base_link
+hands: [l_handball, r_handball]
+feet: [leg_l6_link, leg_r6_link]
+semantic:
+  waist_yaw_joint: waist_yaw
+  leg_l1_joint: left_hip_pitch
+  leg_l2_joint: left_hip_roll
+  leg_l3_joint: left_hip_yaw
+  leg_l4_joint: left_knee
+  leg_l5_joint: left_ankle_pitch
+  leg_l6_joint: left_ankle_roll
+  leg_r1_joint: right_hip_pitch
+  leg_r2_joint: right_hip_roll
+  leg_r3_joint: right_hip_yaw
+  leg_r4_joint: right_knee
+  leg_r5_joint: right_ankle_pitch
+  leg_r6_joint: right_ankle_roll
+  zarm_l1_joint: left_shoulder_pitch
+  zarm_l2_joint: left_shoulder_roll
+  zarm_l3_joint: left_shoulder_yaw
+  zarm_l4_joint: left_elbow
+  zarm_r1_joint: right_shoulder_pitch
+  zarm_r2_joint: right_shoulder_roll
+  zarm_r3_joint: right_shoulder_yaw
+  zarm_r4_joint: right_elbow
+signs: {leg_r1_joint: -1}
+reference:
+  format: isaac_npz
+  source_dir: ../roban_50hz
+  root_body_index: 0
+  root_quat_order: wxyz
+  joint_names: [waist_yaw_joint, zarm_l1_joint, zarm_r1_joint, leg_l1_joint,
+    leg_r1_joint, zarm_l2_joint, zarm_r2_joint, leg_l2_joint, leg_r2_joint,
+    zarm_l3_joint, zarm_r3_joint, leg_l3_joint, leg_r3_joint, zarm_l4_joint,
+    zarm_r4_joint, leg_l4_joint, leg_r4_joint, leg_l5_joint, leg_r5_joint,
+    leg_l6_joint, leg_r6_joint]
